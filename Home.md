@@ -6,4 +6,7 @@
 * [Sets](Sets)
 * [Maps](Maps)
 
+### Functions, destructuring 
 
+* [Functions](Functions)
+* [Destructuring](Destructuring)
