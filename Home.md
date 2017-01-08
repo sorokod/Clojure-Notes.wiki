@@ -2,8 +2,8 @@
 
 ### Lists, maps, sets, vectors
 * [Lists](Lists)
-* [Maps](Maps)
-* [Sets](Sets)
 * [Vectors](Vectors)
+* [Sets](Sets)
+* [Maps](Maps)
 
 
