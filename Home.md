@@ -1,6 +1,8 @@
 *  [Strings and Chars](Strings and Chars)
 
-### Lists, maps, sets, vectors
+### Collections: Lists, maps, sets, vectors
+Official [documentation](http://clojure-doc.org/articles/language/collections_and_sequences.html).
+
 * [Lists](Lists)
 * [Vectors](Vectors)
 * [Sets](Sets)
