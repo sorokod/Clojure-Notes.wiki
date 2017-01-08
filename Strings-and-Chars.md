@@ -14,6 +14,7 @@ Strings are sequences of characters:
 ```clojure
 (first "ab")        ; \a
 (rest "ab")         ; (\b)
+(count "ab")        ; 2 
 ```
 ### Some character stuff:
 Characters are not strings of size 1. They are sequences 
