@@ -1,4 +1,4 @@
-Your standard `size` of a sequence. Second version uses `recur` and is a tail recursive. The pattern is `(loop [x x-initial-value, y y-initial-value] (do-something-with x y))`
+Your standard `size` of a sequence. Second version uses `recur` and is a tail recursive. The pattern is `(loop [x x-initial-value, y y-initial-value] (do-something-with x y))`. Initially `loop` binds the variables in the even positions to the values in the odd positions.
 
 ```clojure
 (defn size [v]
