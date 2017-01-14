@@ -6,6 +6,12 @@ Your standard `size` of a sequence. Second version uses `recur` and is a tail re
 		0
 		(inc (size (rest v)))))
 
+(defn size [v]
+	(loop [l v, ctr 0]
+	(if (empty? l)
+		ctr
+		(recur (rest l) (inc ctr)))))
+
 ```
 
  
