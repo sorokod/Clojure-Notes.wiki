@@ -7,6 +7,7 @@ Official [documentation](http://clojure-doc.org/articles/language/collections_an
 * [Vectors](Vectors)
 * [Sets](Sets)
 * [Maps](Maps)
+* [Sequences](Sequences)
 
 ### Functions, destructuring 
 
