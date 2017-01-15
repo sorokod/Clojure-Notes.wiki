@@ -18,3 +18,13 @@
 (map #(* % %) numbers)    ; (1 4 9 16)
 ```
 ### List comprehension
+
+```clojure
+
+(def numbers [1 2 3])
+(def letters ["a" "b"])
+
+(for [x numbers] (str x))                                      ; ("1" "2" "3")
+(for[x numbers y letters] (str x " " y) )                      ; ("1 a" "1 b" "2 a" "2 b" "3 a" "3 b" "4 a" "4 b")
+(for[x numbers :when (#(< % 3) x), y letters]  (str x " " y) ) ; ("1 a" "1 b" "2 a" "2 b")
+```
