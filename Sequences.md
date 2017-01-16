@@ -36,3 +36,14 @@
 (range 1 4 2) ; (1 3)
 (range  4)    ; (0 1 2 3)
 ```
+
+### Infinite seq. 
+```clojure
+(take 3 (repeat 1))                        ; (1 1 1)
+(take 5 (cycle [1 2 ]))                    ; (1 2 1 2 1)
+
+(take 5 (drop 2 (cycle [1 2 3])))          ; (3 1 2 3 1)
+(->> [1 2 3] (cycle) (drop 2) (take 5))    ; (3 1 2 3 1)
+
+(take 5 (interpose  "x"  (cycle [1 2 3]))) ; (1 "x" 2 "x" 3)
+```
