@@ -28,3 +28,11 @@
 (for[x numbers y letters] (str x " " y) )                      ; ("1 a" "1 b" "2 a" "2 b" "3 a" "3 b" "4 a" "4 b")
 (for[x numbers :when (#(< % 3) x), y letters]  (str x " " y) ) ; ("1 a" "1 b" "2 a" "2 b")
 ```
+
+### Finite seq. - `range`
+
+```clojure
+(range 1 4)   ; (1 2 3)
+(range 1 4 2) ; (1 3)
+(range  4)    ; (0 1 2 3)
+```
