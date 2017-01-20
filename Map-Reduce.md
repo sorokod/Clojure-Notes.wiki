@@ -1,3 +1,4 @@
+```clojure
 
 ; ## map
 (map inc [1 2 3])          ; (2 3 4)
@@ -19,3 +20,5 @@
 ; ## reduce
 (reduce + [1 2 3 4])       ; 10
 (reduce + 15 [1 2 3 4])    ; 25 - optional initial value: 
+
+```
