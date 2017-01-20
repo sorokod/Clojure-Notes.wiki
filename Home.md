@@ -8,7 +8,7 @@ Official [documentation](http://clojure-doc.org/articles/language/collections_an
 * [Sets](Sets)
 * [Maps](Maps)
 * [Sequences](Sequences)
-
+* [Map Reduce](Map Reduce)
 ### Functions, destructuring 
 
 * [Functions](Functions)
