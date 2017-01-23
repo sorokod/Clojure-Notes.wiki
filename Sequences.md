@@ -45,5 +45,28 @@
 (take 5 (drop 2 (cycle [1 2 3])))          ; (3 1 2 3 1)
 (->> [1 2 3] (cycle) (drop 2) (take 5))    ; (3 1 2 3 1)
 
-(take 5 (interpose  "x"  (cycle [1 2 3]))) ; (1 "x" 2 "x" 3)
+; ## interpose
+(->> [1 2 3] (cycle) (drop 2) (interpose " X ") (take 4))  ; (3 " X " 1 " X ")
+
+; ## interleave sequences
+(take 10 (interleave (cycle (range 2)) (cycle (range 3)))) ; (0 0 1 1 0 2 1 0 0 1) - odds are 0 1 0 1... evens are 0 1 2 0 1 2....
+
+; ## iterate repeatedly applies a function with an initial value
+(take 5 (iterate inc 1))                                   ; (1 2 3 4 5)
+(take 5 (iterate dec 0))                                   ; (0 -1 -2 -3 -4)
+
+; ## fibonacci with iterate
+(defn fib-pair [[a b]] [b a+b] )
+
+(take 5
+	(map
+		first
+		(iterate fib-pair [1 1])))                         ; (1 1 2 3 5)
+
+; ## 20th fib number
+(nth (map first (iterate fib-pair [1 1])) 20)              ; 10496
+
+; ## factorial
+(defn factorial [n] (apply * (take n (iterate inc 1))))
+(factorial 5)                                              ; 120
 ```
